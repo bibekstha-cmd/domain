@@ -1,0 +1,10 @@
+/* TEAM */
+Name: Prasanna Shrestha
+Role: Fourth-Year Geomatics Engineering Student
+Focus: Spatial Data Analysis, GIS, Remote Sensing, Photogrammetry
+Site: https://yourdomain.com
+
+/* SITE */
+Last update: 2026-12-04
+Standards: HTML5, CSS3, ES2023, WCAG AA
+Hosting: Cloudflare Pages / Workers Static Assets

@@ -1,0 +1,17 @@
+{
+  "name": "Prasanna Shrestha — Geomatics Engineering Portfolio",
+  "short_name": "Prasanna Shrestha",
+  "description": "Portfolio of Prasanna Shrestha, fourth-year Geomatics Engineering student specializing in spatial data analysis, GIS, remote sensing, and photogrammetry.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111a",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

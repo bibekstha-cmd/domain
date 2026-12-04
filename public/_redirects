@@ -1,0 +1,8 @@
+# Cloudflare Pages Redirects
+# Docs: https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Canonicalize /index.html to /
+/index.html / 301
+
+# Example www to apex redirect (enable/adjust if needed alongside Cloudflare DNS rules)
+# https://www.yourdomain.com/* https://yourdomain.com/:splat 301
