@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Prasanna Shrestha Geomatics Engineering portfolio">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111a"/>
+      <stop offset="55%" stop-color="#0b1b2b"/>
+      <stop offset="100%" stop-color="#0d333c"/>
+    </linearGradient>
+    <radialGradient id="og-glow" cx="82%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <rect width="1200" height="630" fill="url(#og-glow)"/>
+  <g fill="none" stroke="rgba(94,234,212,0.14)" stroke-width="1.5">
+    <path d="M680 120 C820 80, 960 150, 1100 90"/>
+    <path d="M660 190 C810 140, 970 210, 1120 155"/>
+    <path d="M640 260 C800 205, 980 275, 1140 220"/>
+    <path d="M620 330 C790 270, 990 340, 1150 285"/>
+    <path d="M600 400 C780 340, 1000 405, 1160 355"/>
+  </g>
+  <rect x="80" y="84" width="64" height="64" rx="16" fill="#0f766e"/>
+  <text x="112" y="124" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="800">PS</text>
+  <text x="80" y="255" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5">Prasanna Shrestha</text>
+  <text x="80" y="322" fill="#5eead4" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="32" font-weight="600">4th-Year Geomatics Engineering Student</text>
+  <text x="80" y="395" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25">Spatial Data Analysis · GIS · Remote Sensing · Photogrammetry</text>
+  <rect x="80" y="468" width="280" height="46" rx="23" fill="rgba(20,184,166,0.18)" stroke="#14b8a6" stroke-width="1.5"/>
+  <text x="220" y="498" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="19">yourdomain.com</text>
+</svg>
