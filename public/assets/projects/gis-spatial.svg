@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="GIS Spatial Data Analysis multi-layer map visualization">
+  <defs>
+    <linearGradient id="gis-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07131f"/>
+      <stop offset="100%" stop-color="#0f293a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gis-bg)"/>
+  <g stroke="rgba(148,163,184,0.14)" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="160" y1="0" x2="160" y2="500"/>
+    <line x1="320" y1="0" x2="320" y2="500"/>
+    <line x1="480" y1="0" x2="480" y2="500"/>
+    <line x1="640" y1="0" x2="640" y2="500"/>
+  </g>
+  <polygon points="120,120 290,85 370,190 250,285 110,230" fill="rgba(20,184,166,0.22)" stroke="#2dd4bf" stroke-width="2"/>
+  <polygon points="290,85 495,110 530,245 370,190" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="2"/>
+  <polygon points="250,285 370,190 530,245 480,390 285,395" fill="rgba(245,158,11,0.18)" stroke="#fbbf24" stroke-width="2"/>
+  <polygon points="530,245 690,210 705,360 480,390" fill="rgba(20,184,166,0.28)" stroke="#5eead4" stroke-width="2"/>
+  <circle cx="370" cy="190" r="36" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle cx="370" cy="190" r="7" fill="#fbbf24"/>
+  <circle cx="245" cy="180" r="6" fill="#2dd4bf"/>
+  <circle cx="575" cy="300" r="6" fill="#38bdf8"/>
+  <rect x="44" y="34" width="250" height="44" rx="10" fill="rgba(7,19,31,0.86)" stroke="#1e3a4c"/>
+  <text x="64" y="61" fill="#5eead4" font-family="ui-monospace, monospace" font-size="14">GIS // SPATIAL OVERLAY &amp; MCDA</text>
+  <rect x="520" y="422" width="240" height="44" rx="10" fill="rgba(7,19,31,0.86)" stroke="#1e3a4c"/>
+  <text x="542" y="449" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="13">CRS: WGS 84 / UTM ZONE 45N</text>
+</svg>
